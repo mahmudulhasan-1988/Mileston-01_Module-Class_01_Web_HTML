@@ -1,0 +1,23 @@
+.blog{
+    background-color: bisque;
+    
+    
+
+}
+h2{
+    text-decoration: underline;
+}
+
+.spn{
+    color: violet;
+    border: 4px solid chocolate;
+    padding: 10px;
+}
+#second-blog{
+    background-color: aquamarine;
+    /* display: none; */
+    /* visibility: hidden; */
+
+
+
+}

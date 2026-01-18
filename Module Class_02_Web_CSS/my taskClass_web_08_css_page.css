@@ -1,0 +1,16 @@
+#div-sec{
+    background-color: blanchedalmond;
+}
+
+#head-id{
+    color: coral;
+    font-size:5rem;
+    font-weight: bolder;
+    font-style: italic;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+li::marker{
+    color: coral;
+}

@@ -1,0 +1,23 @@
+.container{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    height: 800px;
+    align-items: center;
+}
+
+.box{
+    background-color: bisque;
+    font-size: 4em;
+    height: 300px;
+    width: 300px;
+}
+
+
+.div-content{
+    background-color:steelblue;
+    font-size: 3em;
+    max-width: 1140px;
+    margin: 50px auto;
+    padding: 50px;
+}
